@@ -89,6 +89,7 @@ struct strvec;
 struct repository;
 struct repo_config_values {
 	/* section "core" config values */
+	int trust_ctime;
 	char *attributes_file;
 	int apply_sparse_checkout;
 
@@ -161,7 +162,6 @@ extern char *git_work_tree_cfg;
 
 /* Environment bits from configuration mechanism */
 extern int trust_executable_bit;
-extern int trust_ctime;
 extern int check_stat;
 extern int has_symlinks;
 extern int minimum_abbrev, default_abbrev;
